@@ -57,7 +57,7 @@
 </table>
 
 ### 🎨 Tasarım
-Apple Human Interface Guidelines'a göre tasarlanmış arayüz, sürüklenebilen **Liquid Glass** sekme çubuğu, açık ve koyu tema.
+Apple Human Interface Guidelines'a göre tasarlanmış arayüz, sürüklenebilen ve arkasındakini yansıtan **Liquid Glass** sekme çubuğu, açık ve koyu tema.
 
 ## 📲 Kurulum
 
@@ -67,7 +67,17 @@ Apple Human Interface Guidelines'a göre tasarlanmış arayüz, sürüklenebilen
 2. Dosyayı aç; Android sorarsa tarayıcına "bilinmeyen uygulama yükleme" izni ver.
 3. **Yükle**'ye dokun.
 
-🔄 Yeni bir sürüm çıktığında uygulama açılışta haber verir. Güncelleme mevcut kurulumun üzerine yapılır; hesabın ve verilerin korunur.
+## 🔄 Güncellemeler
+
+1.1.0'dan itibaren yeni sürümler **uygulamanın içinden** gelir; APK indirmekle uğraşmazsın.
+
+- İlk güncellemede Android bir kez "bu kaynaktan yüklemeye izin ver" diye sorar.
+- Google Play Protect tanımadığı bir sürüm için tarama önerirse **"Uygulamayı tara"**yı seç; tarama bitince kurulum sürer.
+- **Android 12 ve üzeri:** sonraki sürümler arka planda indirilir ve sen uygulamayı kullanmıyorken kurulur.
+- **Android 7–11:** sürüm hazır olunca tek dokunuşla onaylarsın.
+- **Profil → Güncelleme** ekranından sürümü görebilir, elle denetleyebilir ya da otomatik güncellemeyi kapatabilirsin. Bir sorun çıkarsa nedeni ve çözümü orada yazar.
+
+Güncelleme mevcut kurulumun üzerine yapılır; hesabın korunur. 1.0.0 kullanıyorsan 1.1.0'ı bir kez elle kurman gerekir.
 
 ## 🔒 Gizlilik
 
