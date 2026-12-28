@@ -1,0 +1,93 @@
+<div align="center">
+
+<img src="assets/kapak.png" width="100%" alt="NeYapsak? — Bugün ne yapsak sorusunun cevabı">
+
+<br><br>
+
+[![Son sürümü indir](https://img.shields.io/badge/Son%20s%C3%BCr%C3%BCm%C3%BC%20indir-Android%20APK-0A84FF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/tahasureyya/NeYapsak/releases/latest)
+
+![Platform](https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-ile%20geli%C5%9Ftirildi-02569B?logo=flutter&logoColor=white)
+![Ücretsiz](https://img.shields.io/badge/fiyat-%C3%BCcretsiz-0A84FF)
+
+**Konser mi, sergi mi, yoksa yakındaki güzel bir kahveci mi?** Aç ve gör.
+
+</div>
+
+<br>
+
+## 📱 Uygulamadan
+
+<table>
+<tr>
+<td align="center" width="25%"><img src="assets/kesfet.png" width="100%" alt="Etkinlik listesi"><br><b>Keşfet</b><br><sub>Yakınındaki etkinlikler</sub></td>
+<td align="center" width="25%"><img src="assets/detay.png" width="100%" alt="Etkinlik detayı"><br><b>Detay</b><br><sub>Tarih, mekan, bilet, yol tarifi</sub></td>
+<td align="center" width="25%"><img src="assets/mekanlar.png" width="100%" alt="Müze ve sanat mekanları"><br><b>Mekanlar</b><br><sub>Sergiler ve müzeler</sub></td>
+<td align="center" width="25%"><img src="assets/harita.png" width="100%" alt="Mekan haritası"><br><b>Harita</b><br><sub>Çevrende neler var</sub></td>
+</tr>
+</table>
+
+## ✨ Özellikler
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎟️ Etkinlikler
+- Konser, tiyatro, stand-up, atölye, sergi ve spor
+- Aynı etkinliğin bütün tarihleri tek kartta
+- Arama; kategori, tarih, uzaklık ve ücretli / ücretsiz filtreleri
+- Liste ve harita görünümü
+- Bilet sayfasına ve yol tarifine tek dokunuş
+- "Gidiyorum" ve "İlgileniyorum" listeleri
+
+</td>
+<td width="50%" valign="top">
+
+### 📍 Mekanlar
+- Kahve, yemek, tatlı, fırın, bar
+- Müze ve sanat, tarihi yer, kütüphane, park
+- Spor, eğlence, alışveriş
+- Şu an sergide olanlar
+- Puanlama ve yakınlığa göre sıralama
+- Liste ve harita görünümü
+
+</td>
+</tr>
+</table>
+
+### 🎨 Tasarım
+Apple Human Interface Guidelines'a göre tasarlanmış arayüz, sürüklenebilen **Liquid Glass** sekme çubuğu, açık ve koyu tema.
+
+## 📲 Kurulum
+
+> **Gereken:** Android 7.0 ve üzeri. iOS sürümü henüz yayımlanmıyor.
+
+1. [**Releases**](https://github.com/tahasureyya/NeYapsak/releases/latest) sayfasından `.apk` dosyasını indir.
+2. Dosyayı aç; Android sorarsa tarayıcına "bilinmeyen uygulama yükleme" izni ver.
+3. **Yükle**'ye dokun.
+
+🔄 Yeni bir sürüm çıktığında uygulama açılışta haber verir. Güncelleme mevcut kurulumun üzerine yapılır; hesabın ve verilerin korunur.
+
+## 🔒 Gizlilik
+
+| | |
+|---|---|
+| 📌 **Konum** | Yalnızca yakınındaki sonuçları ve adresini göstermek için kullanılır. Koordinat, veri sorgusu için uygulama sunucusuna ve adres çözümü için OpenStreetMap'in Nominatim hizmetine gönderilir. |
+| 👤 **Hesap** | Uygulama ücretsiz bir e-posta hesabıyla kullanılır. E-posta adresin ve girdiğin profil bilgileri saklanır; hesabını uygulama içinden silebilirsin. |
+| 🚫 **Reklam ve izleme** | Uygulamada reklam ve üçüncü taraf analiz aracı yoktur. |
+
+## 🗂️ Veri kaynakları
+
+- **Etkinlikler:** [Etkinlik.io](https://etkinlik.io) yayıncı API'si ile mekanların, kurumların ve bilet satıcılarının sayfaları.
+- **Mekanlar ve harita:** © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıcıları (ODbL).
+
+<sub>Etkinlik adları, görselleri ve markalar sahiplerine aittir. Ekran görüntülerindeki afişler örnek amaçlıdır. Tarih, ücret ve yer bilgisi değişebilir; bilet almadan önce satış sayfasından doğrula.</sub>
+
+## 💬 Geri bildirim
+
+Hata, öneri ya da kaldırılmasını istediğin bir kayıt için [**Issues**](https://github.com/tahasureyya/NeYapsak/issues) bölümüne yazabilirsin. Lütfen şifre ya da kişisel bilgi paylaşma.
+
+---
+
+<div align="center"><sub>© 2026 NeYapsak? · Tüm hakları saklıdır. Bu depo yalnızca tanıtım ve sürüm dosyalarını içerir; kaynak kodu açık değildir.</sub></div>
