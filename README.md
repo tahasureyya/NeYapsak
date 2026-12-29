@@ -84,6 +84,7 @@ Güncelleme mevcut kurulumun üzerine yapılır; hesabın korunur. 1.0.0 kullan�
 | | |
 |---|---|
 | 📌 **Konum** | Yalnızca yakınındaki sonuçları ve adresini göstermek için kullanılır. Koordinat, veri sorgusu için uygulama sunucusuna ve adres çözümü için OpenStreetMap'in Nominatim hizmetine gönderilir. |
+| 🖼️ **Fotoğraflar** | Yalnızca profil fotoğrafı seçerken erişim istenir; yalnızca seçip kaydettiğin kare sunucuya yüklenir. |
 | 👤 **Hesap** | Uygulama ücretsiz bir e-posta hesabıyla kullanılır. E-posta adresin ve girdiğin profil bilgileri saklanır; hesabını uygulama içinden silebilirsin. |
 | 🚫 **Reklam ve izleme** | Uygulamada reklam ve üçüncü taraf analiz aracı yoktur. |
 
