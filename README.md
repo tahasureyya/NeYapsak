@@ -79,6 +79,21 @@ Apple Human Interface Guidelines'a göre tasarlanmış arayüz, sürüklenebilen
 
 Güncelleme mevcut kurulumun üzerine yapılır; hesabın korunur. 1.0.0 kullanıyorsan 1.1.0'ı bir kez elle kurman gerekir.
 
+## 🕰️ Sürüm geçmişi
+
+Uygulamanın gelişimini buradan izleyebilirsin. Yayımlanan her sürüm, notları ve APK dosyasıyla [**Releases**](https://github.com/tahasureyya/NeYapsak/releases) sayfasında kalır.
+
+| Sürüm | Tarih | Öne çıkanlar |
+|---|---|---|
+| [**1.1.4**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.1.4) | 30 Aralık 2026 | Arama, kaydırma ve afiş yükleme hızlandırıldı; seçili kategoriye dokununca liste başa döner; internet gelince ekranlar kendiliğinden yüklenir |
+| [**1.1.3**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.1.3) | 30 Aralık 2026 | Sekme çubuğunun camı rengini arkasındaki içerikten alır; yeni sekme simgeleri |
+| [**1.1.2**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.1.2) | 30 Aralık 2026 | Uygulama içinden fotoğraf seçme ve kırpma; Sıvı Cam ve yazı boyutu sürgüleri |
+| [**1.1.1**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.1.1) | 29 Aralık 2026 | Güvenlik: oturum bilgisi Android yedeklerine dahil edilmez |
+| [**1.1.0**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.1.0) | 29 Aralık 2026 | Uygulama içi güncelleme; aşağı kaydırınca küçülen üst bölüm |
+| [**1.0.0**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.0.0) | 29 Aralık 2026 | İlk herkese açık sürüm |
+
+Kurmak için her zaman [son sürümü](https://github.com/tahasureyya/NeYapsak/releases/latest) öneririz; eski sürümler geçmiş olarak durur.
+
 ## 🔒 Gizlilik
 
 | | |
