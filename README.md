@@ -77,7 +77,7 @@ Apple Human Interface Guidelines'a göre tasarlanmış arayüz, sürüklenebilen
 - **Android 7–11:** sürüm hazır olunca tek dokunuşla onaylarsın.
 - **Profil → Güncelleme** ekranından sürümü görebilir, elle denetleyebilir ya da otomatik güncellemeyi kapatabilirsin. Bir sorun çıkarsa nedeni ve çözümü orada yazar.
 
-Güncelleme mevcut kurulumun üzerine yapılır; hesabın korunur. 1.0.0 kullanıyorsan 1.1.0'ı bir kez elle kurman gerekir.
+Güncelleme mevcut kurulumun üzerine yapılır; hesabın korunur. 1.0.0 kullanıyorsan ya da telefonun Android 7.0 ise son sürümü bir kez elle kurman gerekir.
 
 ## 🕰️ Sürüm geçmişi
 
@@ -85,6 +85,7 @@ Uygulamanın gelişimini buradan izleyebilirsin. Yayımlanan her sürüm, notlar
 
 | Sürüm | Tarih | Öne çıkanlar |
 |---|---|---|
+| [**1.1.5**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.1.5) | 30 Aralık 2026 | Bazı telefonlarda (Android 11 ve altı) afişler açılırken görülen donma giderildi; Android 7'de adres, fotoğraf ve güncelleme bağlantıları düzeltildi |
 | [**1.1.4**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.1.4) | 30 Aralık 2026 | Arama, kaydırma ve afiş yükleme hızlandırıldı; seçili kategoriye dokununca liste başa döner; internet gelince ekranlar kendiliğinden yüklenir |
 | [**1.1.3**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.1.3) | 30 Aralık 2026 | Sekme çubuğunun camı rengini arkasındaki içerikten alır; yeni sekme simgeleri |
 | [**1.1.2**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.1.2) | 30 Aralık 2026 | Uygulama içinden fotoğraf seçme ve kırpma; Sıvı Cam ve yazı boyutu sürgüleri |
