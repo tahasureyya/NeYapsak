@@ -85,6 +85,7 @@ Uygulamanın gelişimini buradan izleyebilirsin. Yayımlanan her sürüm, notlar
 
 | Sürüm | Tarih | Öne çıkanlar |
 |---|---|---|
+| [**1.2.1**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.2.1) | 31 Aralık 2026 | Aydınlık temada yeni cam; çarpı arama alanının içinde |
 | [**1.2.0**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.2.0) | 31 Aralık 2026 | Afişler her yerde tam oturur; detay sayfası anında açılır ve daha akıcı kayar |
 | [**1.1.9**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.1.9) | 31 Aralık 2026 | Etkinlikler ve Mekanlar'da yeni üst bölüm: kategoriler, yüzen arama; daha akıcı cam |
 | [**1.1.8**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.1.8) | 31 Aralık 2026 | Yeni Sıvı Cam, yeni filtre menüsü ve cam üst çubuklar |
