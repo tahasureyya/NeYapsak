@@ -116,6 +116,7 @@ Kurulum mevcut uygulamanın üzerine yapılır, hesabınız ve ayarlarınız kor
 
 | Sürüm | Tarih | Öne çıkanlar |
 |---|---|---|
+| [**1.2.3**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.2.3) | 31 Aralık 2026 | Baştan tasarlanan filtre ekranı; durakta hafifçe duran cam sürgüler, uzaklığı elle yazma |
 | [**1.2.2**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.2.2) | 31 Aralık 2026 | Girişte yeni sürüm ekranı; Xiaomi, Redmi ve POCO'da güncelleme düzeltildi; ayrı arama çarpısı, bakım ekranı |
 | [**1.2.1**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.2.1) | 31 Aralık 2026 | Aydınlık temada yeni cam; çarpı arama alanının içinde |
 | [**1.2.0**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.2.0) | 31 Aralık 2026 | Afişler her yerde tam oturur; detay sayfası anında açılır ve daha akıcı kayar |
