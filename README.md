@@ -69,12 +69,13 @@ Apple Human Interface Guidelines'a göre tasarlanmış arayüz, sürüklenebilen
 
 ## 🔄 Güncellemeler
 
-1.1.0'dan itibaren yeni sürümler **uygulamanın içinden** gelir; APK indirmekle uğraşmazsın.
+1.1.0'dan itibaren yeni sürümler **uygulamanın içinden** gelir; APK indirmekle uğraşmazsın. Uygulamaya girince yeni sürümü ve yeniliklerini görürsün.
 
 - İlk güncellemede Android bir kez "bu kaynaktan yüklemeye izin ver" diye sorar.
 - Google Play Protect tanımadığı bir sürüm için tarama önerirse **"Uygulamayı tara"**yı seç; tarama bitince kurulum sürer.
 - **Android 12 ve üzeri:** sonraki sürümler arka planda indirilir ve sen uygulamayı kullanmıyorken kurulur.
 - **Android 7–11:** sürüm hazır olunca tek dokunuşla onaylarsın.
+- **Xiaomi, Redmi ve POCO:** 1.2.2'den itibaren her güncellemede telefonun onay penceresi açılır. 1.2.1 ya da daha eskisinde güncelleme hata verirse son sürümü bir kez elle kur.
 - **Profil → Güncelleme** ekranından sürümü görebilir, elle denetleyebilir ya da otomatik güncellemeyi kapatabilirsin. Bir sorun çıkarsa nedeni ve çözümü orada yazar.
 
 Güncelleme mevcut kurulumun üzerine yapılır; hesabın korunur. 1.0.0 kullanıyorsan ya da telefonun Android 7.0 ise son sürümü bir kez elle kurman gerekir.
@@ -85,6 +86,7 @@ Uygulamanın gelişimini buradan izleyebilirsin. Yayımlanan her sürüm, notlar
 
 | Sürüm | Tarih | Öne çıkanlar |
 |---|---|---|
+| [**1.2.2**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.2.2) | 31 Aralık 2026 | Girişte yeni sürüm ekranı; Xiaomi, Redmi ve POCO'da güncelleme düzeltildi; ayrı arama çarpısı, bakım ekranı |
 | [**1.2.1**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.2.1) | 31 Aralık 2026 | Aydınlık temada yeni cam; çarpı arama alanının içinde |
 | [**1.2.0**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.2.0) | 31 Aralık 2026 | Afişler her yerde tam oturur; detay sayfası anında açılır ve daha akıcı kayar |
 | [**1.1.9**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.1.9) | 31 Aralık 2026 | Etkinlikler ve Mekanlar'da yeni üst bölüm: kategoriler, yüzen arama; daha akıcı cam |
