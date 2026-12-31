@@ -20,7 +20,7 @@
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="assets/kesfet.png" width="100%" alt="Etkinlik listesi"><br><b>Keşfet</b><br><sub>Yakınındaki etkinlikler</sub></td>
+<td align="center" width="25%"><img src="assets/kesfet.png" width="100%" alt="Etkinlik listesi"><br><b>Etkinlikler</b><br><sub>Yakınındaki etkinlikler</sub></td>
 <td align="center" width="25%"><img src="assets/detay.png" width="100%" alt="Etkinlik detayı"><br><b>Detay</b><br><sub>Tarih, mekan, bilet, yol tarifi</sub></td>
 <td align="center" width="25%"><img src="assets/mekanlar.png" width="100%" alt="Müze ve sanat mekanları"><br><b>Mekanlar</b><br><sub>Sergiler ve müzeler</sub></td>
 <td align="center" width="25%"><img src="assets/harita.png" width="100%" alt="Mekan haritası"><br><b>Harita</b><br><sub>Çevrende neler var</sub></td>
@@ -85,6 +85,11 @@ Uygulamanın gelişimini buradan izleyebilirsin. Yayımlanan her sürüm, notlar
 
 | Sürüm | Tarih | Öne çıkanlar |
 |---|---|---|
+| [**1.2.0**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.2.0) | 31 Aralık 2026 | Afişler her yerde tam oturur; detay sayfası anında açılır ve daha akıcı kayar |
+| [**1.1.9**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.1.9) | 31 Aralık 2026 | Etkinlikler ve Mekanlar'da yeni üst bölüm: kategoriler, yüzen arama; daha akıcı cam |
+| [**1.1.8**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.1.8) | 31 Aralık 2026 | Yeni Sıvı Cam, yeni filtre menüsü ve cam üst çubuklar |
+| [**1.1.7**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.1.7) | 31 Aralık 2026 | Aramada doğru sıra: önce adında, sonra açıklamasında geçenler; seçili tarih aramayı gizlemez |
+| [**1.1.6**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.1.6) | 31 Aralık 2026 | Yeni arama alanı ve sesle yazma; anlaşılır hata mesajları |
 | [**1.1.5**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.1.5) | 30 Aralık 2026 | Bazı telefonlarda (Android 11 ve altı) afişler açılırken görülen donma giderildi; Android 7'de adres, fotoğraf ve güncelleme bağlantıları düzeltildi |
 | [**1.1.4**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.1.4) | 30 Aralık 2026 | Arama, kaydırma ve afiş yükleme hızlandırıldı; seçili kategoriye dokununca liste başa döner; internet gelince ekranlar kendiliğinden yüklenir |
 | [**1.1.3**](https://github.com/tahasureyya/NeYapsak/releases/tag/v1.1.3) | 30 Aralık 2026 | Sekme çubuğunun camı rengini arkasındaki içerikten alır; yeni sekme simgeleri |
@@ -101,6 +106,7 @@ Kurmak için her zaman [son sürümü](https://github.com/tahasureyya/NeYapsak/r
 |---|---|
 | 📌 **Konum** | Yalnızca yakınındaki sonuçları ve adresini göstermek için kullanılır. Koordinat, veri sorgusu için uygulama sunucusuna ve adres çözümü için OpenStreetMap'in Nominatim hizmetine gönderilir. |
 | 🖼️ **Fotoğraflar** | Yalnızca profil fotoğrafı seçerken erişim istenir; yalnızca seçip kaydettiğin kare sunucuya yüklenir. |
+| 🎙️ **Sesle yazma** | Mikrofon düğmesi telefonunun kendi konuşma penceresini açar. Uygulama sesi dinlemez ve mikrofon izni istemez; yalnızca yazıya dökülen metni alır. |
 | 👤 **Hesap** | Uygulama ücretsiz bir e-posta hesabıyla kullanılır. E-posta adresin ve girdiğin profil bilgileri saklanır; hesabını uygulama içinden silebilirsin. |
 | 🚫 **Reklam ve izleme** | Uygulamada reklam ve üçüncü taraf analiz aracı yoktur. |
 
