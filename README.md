@@ -10,79 +10,211 @@
 ![Flutter](https://img.shields.io/badge/Flutter-ile%20geli%C5%9Ftirildi-02569B?logo=flutter&logoColor=white)
 ![Ücretsiz](https://img.shields.io/badge/fiyat-%C3%BCcretsiz-0A84FF)
 
-**Konser mi, sergi mi, yoksa yakındaki güzel bir kahveci mi?** Aç ve gör.
+**Konser mi, sergi mi, yoksa yakındaki güzel bir kahveci mi?** Açın ve görün.
+
+[Ekran ekran NeYapsak?](#-ekran-ekran-neyapsak) · [Kurulum](#-kurulum) · [Güncellemeler](#-güncellemeler) · [Gizlilik](#-gizlilik) · [Sürüm geçmişi](#%EF%B8%8F-sürüm-geçmişi)
 
 </div>
 
 <br>
 
-## 📱 Uygulamadan
+NeYapsak?, Ankara, İstanbul ve İzmir'de yakınınızda ne olduğunu tek yerde toplar. **Etkinlikler** sekmesinde konser, tiyatro, stand-up, atölye, sergi ve maçlar; **Mekanlar** sekmesinde kahveciler, restoranlar, müzeler, parklar ve daha fazlası var.
+
+## 📱 Ekran ekran NeYapsak?
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="assets/kesfet.png" width="100%" alt="Etkinlik listesi"><br><b>Etkinlikler</b><br><sub>Yakınındaki etkinlikler</sub></td>
-<td align="center" width="25%"><img src="assets/detay.png" width="100%" alt="Etkinlik detayı"><br><b>Detay</b><br><sub>Tarih, mekan, bilet, yol tarifi</sub></td>
-<td align="center" width="25%"><img src="assets/mekanlar.png" width="100%" alt="Müze ve sanat mekanları"><br><b>Mekanlar</b><br><sub>Sergiler ve müzeler</sub></td>
-<td align="center" width="25%"><img src="assets/harita.png" width="100%" alt="Mekan haritası"><br><b>Harita</b><br><sub>Çevrende neler var</sub></td>
-</tr>
-</table>
-
-## ✨ Özellikler
-
-<table>
-<tr>
-<td width="50%" valign="top">
+<td width="34%" align="center"><img src="assets/etkinlikler.png" width="100%" alt="Etkinlikler ekranı: Duman ve Adamlar konserleri"></td>
+<td width="66%" valign="middle">
 
 ### 🎟️ Etkinlikler
-- Konser, tiyatro, stand-up, atölye, sergi ve spor
-- Aynı etkinliğin bütün tarihleri tek kartta
-- Arama; kategori, tarih, uzaklık ve ücretli / ücretsiz filtreleri
-- Liste ve harita görünümü
-- Bilet sayfasına ve yol tarifine tek dokunuş
-- "Gidiyorum" ve "İlgileniyorum" listeleri
 
-</td>
-<td width="50%" valign="top">
+Uygulama bu ekranla açılır; yakınınızdaki etkinlikler afişleriyle listelenir.
 
-### 📍 Mekanlar
-- Kahve, yemek, tatlı, fırın, bar
-- Müze ve sanat, tarihi yer, kütüphane, park
-- Spor, eğlence, alışveriş
-- Şu an sergide olanlar
-- Puanlama ve yakınlığa göre sıralama
-- Liste ve harita görünümü
+- **Kart:** türü, adı, yeri, tarihi, uzaklığı ve ücretli olup olmadığı
+- **Tek kart, bütün tarihler:** aynı etkinlik günlere bölünüp listeyi doldurmaz
+- **Kategoriler:** üstteki düğmelerle müzik, tiyatro, spor ve diğerleri arasında geçin
+- **Harita simgesi:** aynı etkinlikleri haritada gösterir
 
 </td>
 </tr>
 </table>
 
-### 🎨 Tasarım
-Apple Human Interface Guidelines'a göre tasarlanmış arayüz, sürüklenebilen ve arkasındakini yansıtan **Liquid Glass** sekme çubuğu, açık ve koyu tema.
+<table>
+<tr>
+<td width="66%" valign="middle">
+
+### 🔎 Arama
+
+Etkinliğin ya da mekanın adını yazın; sonuçlar siz yazarken gelir.
+
+- **Doğru sıra:** önce adında, sonra açıklamasında geçenler
+- **Türkçe karakter şart değil:** harfleri tam yazmasanız da bulur
+- **Mikrofon:** söyleyerek arayın
+- **Çarpı:** yazıyı siler, boşken klavyeyi kapatır
+
+</td>
+<td width="34%" align="center"><img src="assets/arama.png" width="100%" alt="Arama ekranı: duman araması ve sonucu"></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="34%" align="center"><img src="assets/filtreler.png" width="100%" alt="Filtre menüsü: sıralama, tarih, yarıçap ve ücret"></td>
+<td width="66%" valign="middle">
+
+### 🎚️ Filtreler
+
+Kategorilerin solundaki düğme filtreleri açar.
+
+- **Sıralama:** önerilen, uzaklık, tarih ya da popüler
+- **Tarih:** bugün, yarın, hafta sonu, önümüzdeki 7 gün, 1 ay ya da 1 yıl
+- **Arama yarıçapı:** 1 km'den bütün şehre kadar
+- **Ücret:** tümü, ücretsiz ya da ücretli
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="66%" valign="middle">
+
+### 📄 Etkinlik detayı
+
+Karta dokununca etkinliğin bütün bilgileri açılır.
+
+- **Ne zaman, nerede:** tarih, saat, mekan, adres ve uzaklık
+- **Bilet Al:** satış sayfasını açar; bileti satıcının kendi sayfasından alırsınız
+- **Yol Tarifi Al:** harita uygulamanızda yolu gösterir
+- **Gidiyorum ve yıldız:** etkinliği "Gidiyorum" ya da "İlgileniyorum" listenize ekler
+
+</td>
+<td width="34%" align="center"><img src="assets/detay.png" width="100%" alt="Etkinlik detayı: Duman konseri"></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="34%" align="center"><img src="assets/mekanlar.png" width="100%" alt="Mekanlar ekranı: sergiler ve müzeler"></td>
+<td width="66%" valign="middle">
+
+### 📍 Mekanlar
+
+Kahve, yemek, tatlı, müze ve sanat, tarihi yer, kütüphane, park, spor, eğlence ve alışveriş.
+
+- **Şu An Sergide:** müze ve galerilerde süren sergiler, bitiş tarihleriyle
+- **Uzaklık:** her mekan size ne kadar yakın olduğuyla gösterilir
+- **Arama:** mekan adı ya da adresle
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="66%" valign="middle">
+
+### ⭐ Mekan detayı ve puanlama
+
+Mekanın fotoğrafı, türü ve uzaklığı bu sayfada.
+
+- **Puan verin:** giriş yaptıysanız mekanı bir ile beş yıldız arasında değerlendirin
+- **Kullanıcı puanı:** yalnızca NeYapsak? kullanıcılarının verdiği puanlardan oluşur
+- **Yol Tarifi Al:** mekana giden yolu açar
+
+</td>
+<td width="34%" align="center"><img src="assets/mekan.png" width="100%" alt="Mekan detayı: Güven Abidesi"></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="34%" align="center"><img src="assets/harita.png" width="100%" alt="Harita: Kızılay çevresindeki kahveciler"></td>
+<td width="66%" valign="middle">
+
+### 🗺️ Harita
+
+Etkinlikleri ve mekanları harita üzerinde gezin.
+
+- **Sayılar:** birbirine yakın yerler tek balonda toplanır, yakınlaştırınca ayrılır
+- **İğneler:** türüne göre renk ve simge taşır; dokununca kartı açılır
+- **Ok düğmesi:** haritayı bulunduğunuz yere getirir
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="66%" valign="middle">
+
+### 🎨 Görünüm ve Sıvı Cam
+
+Uygulamanın görünüşü size kalmış.
+
+- **Tema:** açık, koyu ya da telefonunuzla aynı
+- **Yazı boyutu ve kalın metin:** değişikliği anında önizleyin
+- **Sıvı Cam:** alt çubuk, arama alanı ve düğmeler arkalarındaki görüntüyü yansıtan camdandır. Sürgüyle berraktan opağa ayarlanır, en sağda cam tümüyle kapanır
+
+</td>
+<td width="34%" align="center"><img src="assets/gorunum.png" width="100%" alt="Görünüm ayarları: tema, yazı boyutu ve Sıvı Cam"></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="34%" align="center"><img src="assets/acik.png" width="100%" alt="Açık temada Etkinlikler ekranı"></td>
+<td width="66%" valign="middle">
+
+### ☀️ Açık tema
+
+Her ekran açık temada da eksiksizdir. Arama alanı sayfanın başında sade gri durur, altından içerik geçmeye başlayınca cama dönüşür.
+
+Tasarım, Apple Human Interface Guidelines'a göre hazırlandı: sistem renkleri, okunaklı yazı boyutları ve "Hareketi azalt" gibi erişilebilirlik ayarlarına uyum.
+
+</td>
+</tr>
+</table>
 
 ## 📲 Kurulum
 
 > **Gereken:** Android 7.0 ve üzeri. iOS sürümü henüz yayımlanmıyor.
 
-1. [**Releases**](https://github.com/tahasureyya/NeYapsak/releases/latest) sayfasından `.apk` dosyasını indir.
-2. Dosyayı aç; Android sorarsa tarayıcına "bilinmeyen uygulama yükleme" izni ver.
-3. **Yükle**'ye dokun.
+1. [**Releases**](https://github.com/tahasureyya/NeYapsak/releases/latest) sayfasından `.apk` dosyasını indirin.
+2. Dosyayı açın; Android sorarsa tarayıcınıza "bilinmeyen uygulama yükleme" izni verin.
+3. **Yükle**'ye dokunun.
+4. Ücretsiz hesabınızı oluşturup e-posta adresinizi doğrulayın.
 
 ## 🔄 Güncellemeler
 
-1.1.0'dan itibaren yeni sürümler **uygulamanın içinden** gelir; APK indirmekle uğraşmazsın. Uygulamaya girince yeni sürümü ve yeniliklerini görürsün.
+<table>
+<tr>
+<td width="34%" align="center"><img src="assets/guncelleme.png" width="100%" alt="Yeni sürüm ekranı"></td>
+<td width="66%" valign="middle">
 
-- İlk güncellemede Android bir kez "bu kaynaktan yüklemeye izin ver" diye sorar.
-- Google Play Protect tanımadığı bir sürüm için tarama önerirse **"Uygulamayı tara"**yı seç; tarama bitince kurulum sürer.
-- **Android 12 ve üzeri:** sonraki sürümler arka planda indirilir ve sen uygulamayı kullanmıyorken kurulur.
-- **Android 7–11:** sürüm hazır olunca tek dokunuşla onaylarsın.
-- **Xiaomi, Redmi ve POCO:** 1.2.2'den itibaren her güncellemede telefonun onay penceresi açılır. 1.2.1 ya da daha eskisinde güncelleme hata verirse son sürümü bir kez elle kur.
-- **Profil → Güncelleme** ekranından sürümü görebilir, elle denetleyebilir ya da otomatik güncellemeyi kapatabilirsin. Bir sorun çıkarsa nedeni ve çözümü orada yazar.
+### Yeni sürümler uygulamanın içinden gelir
 
-Güncelleme mevcut kurulumun üzerine yapılır; hesabın korunur. 1.0.0 kullanıyorsan ya da telefonun Android 7.0 ise son sürümü bir kez elle kurman gerekir.
+Uygulamaya girince yeni sürümü ve yeniliklerini görür, **Güncelle**'ye dokunursunuz. "Sonra" derseniz aynı sürüm bir gün sorulmaz.
+
+- **Profil → Güncelleme:** sürümü görün, elle denetleyin ya da otomatik güncellemeyi kapatın. Sorun çıkarsa nedeni ve çözümü orada yazar
+- Güncelleme kurulu uygulamanın üzerine yapılır; hesabınız korunur
+
+</td>
+</tr>
+</table>
+
+| Telefon | Güncelleme nasıl kurulur? |
+|---|---|
+| **Android 12 ve üzeri** | İlk seferde bir kez izin istenir. Sonraki sürümler arka planda indirilir ve siz uygulamayı kullanmıyorken kurulur. |
+| **Android 7–11** | Sürüm hazır olunca tek dokunuşla onaylarsınız. |
+| **Xiaomi, Redmi, POCO** | 1.2.2'den itibaren her güncellemede telefonun onay penceresi açılır. 1.2.1 ya da daha eskisinde hata alırsanız son sürümü bir kez elle kurun. |
+
+Google Play Protect tanımadığı bir sürüm için tarama önerirse **"Uygulamayı tara"**yı seçin; tarama bitince kurulum sürer. 1.0.0 kullanıyorsanız ya da telefonunuz Android 7.0 ise son sürümü bir kez elle kurmanız gerekir.
 
 ## 🕰️ Sürüm geçmişi
 
-Uygulamanın gelişimini buradan izleyebilirsin. Yayımlanan her sürüm, notları ve APK dosyasıyla [**Releases**](https://github.com/tahasureyya/NeYapsak/releases) sayfasında kalır.
+Uygulamanın gelişimini buradan izleyebilirsiniz. Yayımlanan her sürüm, notları ve APK dosyasıyla [**Releases**](https://github.com/tahasureyya/NeYapsak/releases) sayfasında kalır.
 
 | Sürüm | Tarih | Öne çıkanlar |
 |---|---|---|
@@ -107,10 +239,10 @@ Kurmak için her zaman [son sürümü](https://github.com/tahasureyya/NeYapsak/r
 
 | | |
 |---|---|
-| 📌 **Konum** | Yalnızca yakınındaki sonuçları ve adresini göstermek için kullanılır. Koordinat, veri sorgusu için uygulama sunucusuna ve adres çözümü için OpenStreetMap'in Nominatim hizmetine gönderilir. |
-| 🖼️ **Fotoğraflar** | Yalnızca profil fotoğrafı seçerken erişim istenir; yalnızca seçip kaydettiğin kare sunucuya yüklenir. |
-| 🎙️ **Sesle yazma** | Mikrofon düğmesi telefonunun kendi konuşma penceresini açar. Uygulama sesi dinlemez ve mikrofon izni istemez; yalnızca yazıya dökülen metni alır. |
-| 👤 **Hesap** | Uygulama ücretsiz bir e-posta hesabıyla kullanılır. E-posta adresin ve girdiğin profil bilgileri saklanır; hesabını uygulama içinden silebilirsin. |
+| 📌 **Konum** | Yalnızca yakınınızdaki sonuçları ve adresinizi göstermek için kullanılır. Koordinat, veri sorgusu için uygulama sunucusuna ve adres çözümü için OpenStreetMap'in Nominatim hizmetine gönderilir. |
+| 🖼️ **Fotoğraflar** | Yalnızca profil fotoğrafı seçerken erişim istenir; yalnızca seçip kaydettiğiniz kare sunucuya yüklenir. |
+| 🎙️ **Sesle yazma** | Mikrofon düğmesi telefonunuzun kendi konuşma penceresini açar. Uygulama sesi dinlemez ve mikrofon izni istemez; yalnızca yazıya dökülen metni alır. |
+| 👤 **Hesap** | Uygulama ücretsiz bir e-posta hesabıyla kullanılır. E-posta adresiniz ve girdiğiniz profil bilgileri saklanır; hesabınızı uygulama içinden silebilirsiniz. |
 | 🚫 **Reklam ve izleme** | Uygulamada reklam ve üçüncü taraf analiz aracı yoktur. |
 
 ## 🗂️ Veri kaynakları
@@ -118,11 +250,11 @@ Kurmak için her zaman [son sürümü](https://github.com/tahasureyya/NeYapsak/r
 - **Etkinlikler:** [Etkinlik.io](https://etkinlik.io) yayıncı API'si ile mekanların, kurumların ve bilet satıcılarının sayfaları.
 - **Mekanlar ve harita:** © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıcıları (ODbL).
 
-<sub>Etkinlik adları, görselleri ve markalar sahiplerine aittir. Ekran görüntülerindeki afişler örnek amaçlıdır. Tarih, ücret ve yer bilgisi değişebilir; bilet almadan önce satış sayfasından doğrula.</sub>
+<sub>Etkinlik adları, görselleri ve markalar sahiplerine aittir. Ekran görüntülerindeki afişler örnek amaçlıdır. Tarih, ücret ve yer bilgisi değişebilir; bilet almadan önce satış sayfasından doğrulayın. Ekran görüntüleri Kızılay seçiliyken alınmıştır.</sub>
 
 ## 💬 Geri bildirim
 
-Hata, öneri ya da kaldırılmasını istediğin bir kayıt için [**Issues**](https://github.com/tahasureyya/NeYapsak/issues) bölümüne yazabilirsin. Lütfen şifre ya da kişisel bilgi paylaşma.
+Hata, öneri ya da kaldırılmasını istediğiniz bir kayıt için [**Issues**](https://github.com/tahasureyya/NeYapsak/issues) bölümüne yazabilirsiniz. Lütfen şifre ya da kişisel bilgi paylaşmayın.
 
 ---
 
